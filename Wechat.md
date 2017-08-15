@@ -7,6 +7,7 @@ winetricks-zh riched20
 ```sh
 winetricks-zh cjkfonts
 ```
+    + 上面这种方式安装字体会出现乱码，建议通过`winetricks cjkfonts`（这一步也能够修复乱码问题）
 + 无法发送表情
 ```sh
 winetricks-zh ole32
