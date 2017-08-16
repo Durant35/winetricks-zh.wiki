@@ -12,5 +12,18 @@ winetricks-zh cjkfonts
 ```sh
 winetricks-zh ole32
 ```
-+ 使用`winetricks-zh`将上述三个DLL安装到`.wine`系统盘后，能够发送表情、汉子、文件
++ 使用`winetricks-zh`将上述三个DLL安装到`.wine`系统盘后，能够发送表情、汉字、文件
     + 还是不能发送图片/粘贴也只能粘贴非汉字
+
+### 08.16
++ 目前环境
+    + 微信2.5.0.67
+    + wine-2.14
+    + winetricks 20170614-next
+    + winetricks-zh 20170614-next
+    + 容器：Windows 10
+    + 通过winetricks先后安装了：riched20、ole32、cjkfonts
++ 可以发送本地截图，微信自带的截图软件的截图还是不行
++ 右上角状态栏新消息晃动正常，提示音正常
++ 网页内容必须粘贴到输入栏或者本地编辑器才能正常粘贴到编辑框
++ 从网页复制的图片不能正常粘贴
