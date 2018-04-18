@@ -2,3 +2,11 @@
 > http://cdn01.foxitsoftware.com/pub/foxit/reader/desktop/win/
 
 + 目前本人能安装的最新版本是：[FoxitReader724.1012_zh_cn_Setup.exe](http://cdn01.foxitsoftware.com/pub/foxit/reader/desktop/win/7.x/7.2/zh_cn/FoxitReader724.1012_zh_cn_Setup.exe)
+
++ 更改皮肤
++ 偏好设置
+    + 自动打开上次浏览记录
+    + ...
++ 自定义工具栏
+    + 自定义注释快捷键
+    + ...
