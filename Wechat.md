@@ -1,3 +1,23 @@
+### 2018.04.18
++ 按照之前的记录能够完美安装
+    + 删掉`~/.wine`系统容器，重新创建：[~/.wine](https://github.com/Durant35/winetricks-zh/wiki/.wine)
+    + 配置系统大小、分辨率等：**133dpi**最佳
+    + 采用`winetricks-zh`在`~/.wine`容器中安装riched20、ole32、cjkfonts等DLL，其中cjkfonts下载安装速度感人，riched20、ole32则太慢，通过从[这里](https://pan.baidu.com/s/1Bipno4h_4xpnqR6rIDDUVw)下载的`win2ksp4`+`winxpsp3`解压到安装缓存`~/.cache/winetricks`中快速完成
+
+### 2017.08.16
++ 目前环境
+    + 微信2.5.0.67
+    + wine-2.14
+    + winetricks 20170614-next
+    + winetricks-zh 20170614-next
+    + 容器：Windows 10
+    + 通过winetricks-zh在`.wine`缺省容器中先后安装了：riched20、ole32、cjkfonts
++ 可以发送本地截图，微信自带的截图软件的截图还是不行(更新微信版本后可以)
++ 右上角状态栏新消息晃动正常，提示音正常
++ 网页内容必须粘贴到输入栏或者本地编辑器才能正常粘贴到编辑框
++ 从网页复制的图片不能正常粘贴
+
+### 2017.08.01
 + 直接双击安装到`.wine`下
 + 编辑框无法获取光标
 ```sh
@@ -14,16 +34,3 @@ winetricks-zh ole32
 ```
 + 使用`winetricks-zh`将上述三个DLL安装到`.wine`系统盘后，能够发送表情、汉字、文件
     + 还是不能发送图片/粘贴也只能粘贴非汉字
-
-### 08.16
-+ 目前环境
-    + 微信2.5.0.67
-    + wine-2.14
-    + winetricks 20170614-next
-    + winetricks-zh 20170614-next
-    + 容器：Windows 10
-    + 通过winetricks在`.wine`缺省容器中先后安装了：riched20、ole32、cjkfonts
-+ 可以发送本地截图，微信自带的截图软件的截图还是不行(更新微信版本后可以)
-+ 右上角状态栏新消息晃动正常，提示音正常
-+ 网页内容必须粘贴到输入栏或者本地编辑器才能正常粘贴到编辑框
-+ 从网页复制的图片不能正常粘贴
