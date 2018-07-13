@@ -1,6 +1,6 @@
 ### 2018.07.13
 + Wine中文字体变成框框问题
-    + [option] [安装Win字体](https://github.com/Durant35/LatexThesis4SYSU/wiki/Ubuntu16.04)
+    + 将 [字体](https://github.com/Durant35/LatexThesis4SYSU/wiki/Ubuntu16.04)直接复制到`~/.wine/drive_c/windows/Fonts`
     + 采用`winetricks-zh`在`~/.wine`容器中安装cjkfonts、文泉驿字体
 
 ### 2018.04.18
