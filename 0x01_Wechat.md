@@ -2,6 +2,7 @@
 + 下载Wechat双击安装，安装在`~/.wine`缺省容器中
 + 通过**winetricks-zh**在`~/.wine`缺省容器中先后安装：riched20、ole32依次解决编辑框无法获取光标、无法发送表情等问题
 + 有很好的用户体验，除了_微信内部url展开异常退出_外
+![image](https://user-images.githubusercontent.com/6770853/42722811-53cca91c-8785-11e8-99f4-1d623b44f9b6.png)
 
 ### 2018.07.13
 + Wine中文字体变成框框问题
