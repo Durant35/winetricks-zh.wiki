@@ -22,3 +22,4 @@ Welcome to the winetricks-zh wiki!
     - [x] Foxit Reader
     - [x] Fast Stone Capture
     - [x] Source Insight 3
+    - [ ] 百度云盘
