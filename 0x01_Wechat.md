@@ -1,3 +1,7 @@
+### 2018.07.14
++ 下载Wechat双击安装，安装在`~/.wine`缺省容器中
++ 通过**winetricks-zh**在`~/.wine`缺省容器中先后安装：riched20、ole32依次解决编辑框无法获取光标、无法发送表情等问题
+
 ### 2018.07.13
 + Wine中文字体变成框框问题
     + 将 [字体](https://github.com/Durant35/LatexThesis4SYSU/wiki/Ubuntu16.04)直接复制到`~/.wine/drive_c/windows/Fonts`
