@@ -11,7 +11,7 @@
 
 ### 2018.04.18
 + 按照之前的记录能够完美安装
-    + 删掉`~/.wine`系统容器，重新创建：[~/.wine](https://github.com/Durant35/winetricks-zh/wiki/.wine)
+    + 删掉`~/.wine`系统容器，重新创建：[~/.wine](https://github.com/Durant35/winetricks-zh/wiki/0x00_.wine)
     + 配置系统大小、分辨率等：**133dpi**最佳
     + 采用`winetricks-zh`在`~/.wine`容器中安装riched20、ole32、cjkfonts等DLL，其中cjkfonts下载安装速度感人，riched20、ole32则太慢，通过从[这里](https://pan.baidu.com/s/1Bipno4h_4xpnqR6rIDDUVw)下载的`win2ksp4`+`winxpsp3`解压到安装缓存`~/.cache/winetricks`中快速完成
 
