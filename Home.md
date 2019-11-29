@@ -8,7 +8,7 @@ Welcome to the winetricks-zh wiki!
     + winetricks-zh <=== winetricks <=== [Wine](https://www.winehq.org/)
         + Wine系统库容器：`~/.wine`
         + winetricks/winetricks-zh应用容器：`~/.local/share/wineprefixes`
-+ 汉化Wine: 修改Ubuntu系统`LC_ALL`
++ 汉化Wine: 修改Ubuntu系统`LC_ALL`（不更换字体，只更新LC_ALL即可汉化）
     ```sh
     1. 查看语言
     $ locale
