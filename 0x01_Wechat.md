@@ -1,3 +1,10 @@
+### 2019.11.29
++ 按照[0x00_.wine](https://github.com/Durant35/winetricks-zh/wiki/0x00_.wine)快速安装wine、汉化
++ **winecfg**安装装载器，并完成Win10/133dpi配置
++ 拷贝`~/.cache/winetricks`以及**WeChat_C1018.exe**至新系统并解压`~/.cache/winetricks`
++ 快速安装**winetricks-zh**
++ 使用**winetricks-zh**安装安装**riched20**、**ole32**DLL，安装**cjkfonts**、**wenquanyi**字体
+
 ### 2018.07.14
 + 下载Wechat双击安装，安装在`~/.wine`缺省容器中
 + 通过**winetricks-zh**在`~/.wine`缺省容器中先后安装：riched20、ole32依次解决编辑框无法获取光标、无法发送表情等问题
