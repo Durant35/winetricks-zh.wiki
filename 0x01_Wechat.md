@@ -4,6 +4,7 @@
 + 拷贝`~/.cache/winetricks`以及**WeChat_C1018.exe**至新系统并解压`~/.cache/winetricks`
 + 快速安装**winetricks-zh**
 + 使用**winetricks-zh**安装安装**riched20**、**ole32**DLL，安装**cjkfonts**、**wenquanyi**字体
++ 双击**WeChat_C1018.exe**直接安装即可
 
 ### 2018.07.14
 + 下载Wechat双击安装，安装在`~/.wine`缺省容器中
