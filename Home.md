@@ -28,6 +28,17 @@ Welcome to the winetricks-zh wiki!
     LC_IDENTIFICATION="zh_CN.UTF-8"
     LC_ALL="zh_CN.UTF-8"
     3. 需要注销才能生效
+    
+    4. Recommend
+    $ vim ~/.local/share/applications/wine/Programs/WeChat/WeChat.desktop
+    [Desktop Entry]
+    Name=WeChat
+    Exec=env LC_ALL=zh_CN.UTF-8 WINEPREFIX="/home/garychan/.wine" wine C:\\\\windows\\\\command\\\\start.exe /Unix /home/garychan/.wine/dosdevices/c:/ProgramData/Microsoft/Windows/Start\\ Menu/Programs/WeChat/WeChat.lnk
+    Type=Application
+    StartupNotify=true
+    Path=/home/garychan/.wine/dosdevices/c:/Program Files (x86)/Tencent/WeChat
+    Icon=06F2_WeChat.0
+    StartupWMClass=wechat.exe
     ```
 + 安装Wiki支持的App
     - [x] Wechat
