@@ -29,7 +29,7 @@ Welcome to the winetricks-zh wiki!
     LC_ALL="zh_CN.UTF-8"
     3. 需要注销才能生效
     
-    4. Recommend
+    4. Recommend(需要重启才能生效)
     $ vim ~/.local/share/applications/wine/Programs/WeChat/WeChat.desktop
     [Desktop Entry]
     Name=WeChat
